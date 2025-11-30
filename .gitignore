@@ -1,0 +1,227 @@
+data# .gitignore for PySpark Data Engineering Project
+
+# ============================================================================
+# Python
+# ============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.hypothesis/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================================
+# Spark / Big Data
+# ============================================================================
+# Spark output directories
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Parquet files (data output)
+data/output/
+data/output.parquet/
+*.parquet/
+output/
+output.parquet/
+
+# Checkpoint directories
+_checkpoints/
+checkpoints/
+.ipynb_checkpoints/
+
+# Spark logs
+*.log
+logs/
+spark-events/
+
+# ============================================================================
+# Data Files (Exclude large datasets from git)
+# ============================================================================
+# Dataset files
+data/dataset_A.parquet/
+data/dataset_B.parquet/
+data/*.parquet/
+data/*.csv
+*.csv
+*.tsv
+*.json
+*.avro
+
+# Compressed data
+*.zip
+*.tar.gz
+*.gz
+*.bz2
+*.7z
+
+# ============================================================================
+# Configuration & Secrets
+# ============================================================================
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+secrets/
+credentials/
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# GCP credentials  
+gcloud-credentials.json
+*.json
+
+# Config overrides (keep template, ignore actual)
+config/local.yaml
+config/prod.yaml
+config/*.local.yaml
+
+# ============================================================================
+# Operating System
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================================
+# Project Specific
+# ============================================================================
+# Jupyter notebooks output
+*.ipynb_checkpoints/
+notebooks/*.html
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Test data (keep small samples, ignore large test files)
+test_data/large/
+tests/data/*.parquet/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================================================
+# Documentation
+# ============================================================================
+# Sphinx documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# ============================================================================
+# Docker
+# ============================================================================
+# Docker volumes
+docker-volumes/
+.docker/
+
+# ============================================================================
+# CI/CD
+# ============================================================================
+.github/workflows/*.local.yml
+
+# ============================================================================
+# Exclude BUT Keep Directory Structure
+# ============================================================================
+# Keep empty data directories with .gitkeep
+!data/.gitkeep
+!data/output/.gitkeep
+!logs/.gitkeep
+```
+
+## Additional files to create:
+
+**data/.gitkeep** (keep empty directories):
+```
+# This file ensures the data directory is tracked by git
+# but the actual data files are ignored
+```
+
+**config/.gitkeep:**
+```
+# Config directory placeholder
