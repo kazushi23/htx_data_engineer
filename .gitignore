@@ -129,7 +129,6 @@ aws-credentials.json
 
 # GCP credentials  
 gcloud-credentials.json
-*.json
 
 # Config overrides (keep template, ignore actual)
 config/local.yaml
@@ -161,7 +160,6 @@ $RECYCLE.BIN/
 # ============================================================================
 # Jupyter notebooks output
 *.ipynb_checkpoints/
-*.ipynb
 notebooks/*.html
 
 # Temporary files

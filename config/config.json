@@ -1,0 +1,14 @@
+{
+  "app_name": "htx",
+  "master": "local[*]",
+
+  "paths": {
+    "hadoop_home": "C:/Program Files/Spark/spark-3.3.0-bin-hadoop3/hadoop",
+    "python_path": "C:/Users/kf230/anaconda3/envs/pyspark_env/python.exe"
+  },
+
+  "configs": {
+    "spark.executor.memory": "2g",
+    "spark.executor.cores": "2"
+  }
+}
