@@ -161,6 +161,7 @@ $RECYCLE.BIN/
 # ============================================================================
 # Jupyter notebooks output
 *.ipynb_checkpoints/
+*.ipynb
 notebooks/*.html
 
 # Temporary files
