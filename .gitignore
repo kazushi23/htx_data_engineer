@@ -102,9 +102,6 @@ data/dataset_B.parquet/
 data/*.parquet/
 data/*.csv
 *.csv
-*.tsv
-*.json
-*.avro
 
 # Compressed data
 *.zip
