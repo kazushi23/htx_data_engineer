@@ -52,6 +52,8 @@ def main():
     # rdd_B = load_parquet_rdd(spark, dataset_B_path)
 
     rdd_ranked = compute_item_ranking(rdd_A, top_x=top_x)
+    for item in rdd_ranked.collect():
+        print(item)
 
     df_cols = ["geographical_location_oid", "item_rank", "item_name"]
     df_out = rdd_ranked.toDF(df_cols)

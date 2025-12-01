@@ -18,6 +18,4 @@ def get_spark_session(config_path="config/config.json"):
 
     spark = builder.getOrCreate()
 
-    print("Spark session created with master:", spark.sparkContext.master)
-
     return spark
